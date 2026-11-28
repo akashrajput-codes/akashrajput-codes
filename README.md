@@ -42,7 +42,7 @@ Passionate about programming, problem-solving, and emerging technologies. I'm cu
 
 ## 🚀 Featured Projects
 
-### 🔐 [Strong Password Generator](https://github.com/akashrajput-codes/strong-password-generator)
+### 🔐 [Strong Password Generator](https://github.com/akashrajput-codes/strong-password-generator-c)
 A command-line application written in C that:
 
 - Generates secure random passwords
